@@ -1,3 +1,5 @@
 # Gabrovk
-PHP OpenVK API for iOS Client
-Code will be uploaded soon!
+Social media inspired on VK + API for clients
+
+
+code will be upload in a later time
