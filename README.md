@@ -1,11 +1,5 @@
 # Gabrovk
-The Open Source complete feature reimplementation for OpenVK app
-
-
-
-Code Will be Uploaded in a later time
-
-
+The Open Source complete feature reimplementation for OpenVK app (Not Ready for Production)
 
 # What is working?
 - Logging In and Registering(HTML Page)
